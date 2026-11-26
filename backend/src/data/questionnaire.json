@@ -1,0 +1,207 @@
+{
+  "title": "NeuroChat Mental Health Screening",
+  "timeframe": "Over the last 2 weeks, how often have you been bothered by each item?",
+  "disclaimer": "This is a symptom screening tool, not a diagnosis. It can highlight patterns worth discussing with a licensed mental health professional.",
+  "options": [
+    {
+      "value": 0,
+      "label": "Not at all",
+      "detail": "This has not been present recently."
+    },
+    {
+      "value": 1,
+      "label": "Several days",
+      "detail": "This has shown up occasionally."
+    },
+    {
+      "value": 2,
+      "label": "More than half the days",
+      "detail": "This has been present often."
+    },
+    {
+      "value": 3,
+      "label": "Nearly every day",
+      "detail": "This has been present almost daily."
+    }
+  ],
+  "questions": [
+    {
+      "id": "interest",
+      "text": "Little interest or pleasure in doing things",
+      "helper": "Consider work, study, relationships, hobbies, and daily routines.",
+      "domain": "Depression"
+    },
+    {
+      "id": "low_mood",
+      "text": "Feeling down, depressed, or hopeless",
+      "helper": "Include sadness, emptiness, discouragement, or feeling emotionally flat.",
+      "domain": "Depression"
+    },
+    {
+      "id": "sleep",
+      "text": "Trouble falling or staying asleep, or sleeping too much",
+      "helper": "Think about both insomnia and oversleeping.",
+      "domain": "Depression"
+    },
+    {
+      "id": "energy",
+      "text": "Feeling tired or having little energy",
+      "helper": "Include fatigue that makes ordinary tasks harder.",
+      "domain": "Depression"
+    },
+    {
+      "id": "appetite",
+      "text": "Poor appetite or overeating",
+      "helper": "Notice changes in appetite, cravings, or eating patterns.",
+      "domain": "Depression"
+    },
+    {
+      "id": "self_worth",
+      "text": "Feeling bad about yourself, or that you have let yourself or others down",
+      "helper": "Include guilt, shame, or harsh self-criticism.",
+      "domain": "Depression"
+    },
+    {
+      "id": "focus",
+      "text": "Trouble concentrating on things",
+      "helper": "Examples include reading, work, study, or following conversations.",
+      "domain": "Depression"
+    },
+    {
+      "id": "movement",
+      "text": "Moving or speaking so slowly others could notice, or being unusually fidgety",
+      "helper": "Think about visible slowing down or restlessness.",
+      "domain": "Depression"
+    },
+    {
+      "id": "self_harm",
+      "text": "Thoughts that you would be better off dead or of hurting yourself",
+      "helper": "Any amount of this deserves support from a real person.",
+      "domain": "Safety"
+    },
+    {
+      "id": "nervous",
+      "text": "Feeling nervous, anxious, or on edge",
+      "helper": "Include physical tension, dread, or being keyed up.",
+      "domain": "Anxiety"
+    },
+    {
+      "id": "worry_control",
+      "text": "Not being able to stop or control worrying",
+      "helper": "Notice whether worries keep going even when you try to pause them.",
+      "domain": "Anxiety"
+    },
+    {
+      "id": "worry_many",
+      "text": "Worrying too much about different things",
+      "helper": "Include work, school, health, finances, family, or the future.",
+      "domain": "Anxiety"
+    },
+    {
+      "id": "relax",
+      "text": "Trouble relaxing",
+      "helper": "Think about whether your body or mind has difficulty settling.",
+      "domain": "Anxiety"
+    },
+    {
+      "id": "restless",
+      "text": "Being so restless that it is hard to sit still",
+      "helper": "Include pacing, agitation, or needing to keep moving.",
+      "domain": "Anxiety"
+    },
+    {
+      "id": "irritable",
+      "text": "Becoming easily annoyed or irritable",
+      "helper": "Notice if small things trigger a stronger reaction than usual.",
+      "domain": "Anxiety"
+    },
+    {
+      "id": "dread",
+      "text": "Feeling afraid as if something awful might happen",
+      "helper": "Include a sense of threat even when nothing specific is happening.",
+      "domain": "Anxiety"
+    },
+    {
+      "id": "overwhelmed",
+      "text": "Feeling overwhelmed by responsibilities or pressure",
+      "helper": "Think about stress load, deadlines, caregiving, or conflict.",
+      "domain": "Stress"
+    },
+    {
+      "id": "burnout",
+      "text": "Feeling emotionally drained, detached, or burned out",
+      "helper": "Include feeling numb, cynical, or unable to recover after rest.",
+      "domain": "Stress"
+    },
+    {
+      "id": "intrusions",
+      "text": "Unwanted memories, nightmares, or flashbacks related to a difficult event",
+      "helper": "This can include body reactions when reminded of what happened.",
+      "domain": "Trauma"
+    },
+    {
+      "id": "avoidance",
+      "text": "Avoiding reminders, places, people, or feelings linked to a difficult event",
+      "helper": "Notice whether avoidance is shrinking your life or choices.",
+      "domain": "Trauma"
+    },
+    {
+      "id": "hypervigilance",
+      "text": "Feeling on guard, easily startled, or unsafe even in ordinary situations",
+      "helper": "Include scanning for danger or difficulty feeling calm.",
+      "domain": "Trauma"
+    },
+    {
+      "id": "elevated_energy",
+      "text": "Periods of unusually elevated or irritable mood with much more energy than usual",
+      "helper": "Think about changes that others might notice as not like your usual self.",
+      "domain": "Mood elevation"
+    },
+    {
+      "id": "less_sleep",
+      "text": "Needing much less sleep than usual but still feeling energetic",
+      "helper": "This is different from insomnia where you feel tired and want sleep.",
+      "domain": "Mood elevation"
+    },
+    {
+      "id": "impulsive",
+      "text": "Doing unusually risky or impulsive things that could cause harm",
+      "helper": "Examples include spending, driving, sex, substances, or conflict.",
+      "domain": "Mood elevation"
+    },
+    {
+      "id": "unusual_perceptions",
+      "text": "Hearing, seeing, or strongly believing things others do not seem to share",
+      "helper": "Include experiences that feel confusing, frightening, or hard to reality-check.",
+      "domain": "Reality testing"
+    },
+    {
+      "id": "substances",
+      "text": "Using alcohol, drugs, or medications in a way that feels hard to control",
+      "helper": "Include using more than intended or using to cope with feelings.",
+      "domain": "Substance use"
+    },
+    {
+      "id": "eating_body",
+      "text": "Eating, weight, exercise, or body image concerns taking up a lot of mental space",
+      "helper": "Include restriction, bingeing, purging, compulsive exercise, or distress.",
+      "domain": "Eating concerns"
+    },
+    {
+      "id": "functioning",
+      "text": "These difficulties are interfering with work, school, relationships, or self-care",
+      "helper": "Rate the impact on your real life, not just how intense the feeling is.",
+      "domain": "Functioning"
+    }
+  ],
+  "sources": [
+    {
+      "label": "PHQ Screeners",
+      "url": "https://www.phqscreeners.com/select-screener"
+    },
+    {
+      "label": "988 Suicide & Crisis Lifeline",
+      "url": "https://988lifeline.org/"
+    }
+  ]
+}
